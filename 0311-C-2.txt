@@ -1,0 +1,25 @@
+// Online C compiler to run C program online
+#include <stdio.h>
+
+int main() {
+    
+    int num;
+    
+    printf("숫자를 입력하세요: ");
+    scanf("%d", &num);
+    
+    if(num % 2 == 0) //if조건문, (입력받은 num을 2로 나눴을 때 나머지가 0이 나온다면)
+		//+더하기, -빼기, *곱하기, /나누기, %나머지, >크다, < 작다, >= 이상, <= 이하, == 같다, != 같지않다, = 대입
+    
+{		//if와 else는 한 문장만 입력되기 때문에 2문장 이상을 넣으려면 { }를 이용해야함
+    		//if의 조건문이 맞으면 나오는 구문
+    printf("짝수\n");	
+    printf("2로 나눈 나머지가 0\n");
+    }
+    else //else 그렇지않으면, if가 아닐때 나오는 것
+    {
+    printf("홀수\n");
+    printf("2로 나눈 나머지가 1\n");
+    }
+    return 0;
+}
