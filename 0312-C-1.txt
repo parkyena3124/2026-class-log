@@ -1,0 +1,32 @@
+#include <stdio.h>
+
+int main() {
+    
+    int sub;
+    
+    while(1)//참일때 반복, 0 -> 거짓(false), 1 -> 참(true)
+                //무한 반복
+{
+    printf("숫자를 입력하세요: ");
+    scanf("%d", &sub);
+
+
+    if(sub == 10)
+    {
+        printf("정답입니다\n");
+        break;
+    }
+    
+    else if(sub > 10)    
+    {
+        printf("너무 높아요\n");
+    }
+    
+    else
+    {
+        printf("너무 낮아요\n");
+    }
+
+}   
+    return 0;
+}
