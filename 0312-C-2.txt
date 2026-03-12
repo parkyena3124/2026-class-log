@@ -1,0 +1,26 @@
+#include <stdio.h>
+int main() {
+    
+    char blood;
+    
+    printf("당신의 혈액형은? A or B or O:  ");
+    scanf(" %c", &blood);
+    
+    //조건문 switch ~case
+    switch(blood)
+    {
+        case 'A':
+            printf("A형입니다\n");
+            break;
+        case 'B':
+            printf("B형입니다\n");
+            break;
+        case 'O':
+            printf("O형입니다\n");
+            break;
+        default:
+            printf("입력 오류\n");
+        
+    }
+    return 0;
+}
